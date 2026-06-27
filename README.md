@@ -1,14 +1,44 @@
-# Enterprise RAG — HR Assistant on WhatsApp
+<h1 align="center">🤖 WhatsApp HR Assistant — RAG + HRMS + OTP</h1>
 
-A Claude-style HR assistant that employees talk to **on WhatsApp**. It can:
+<p align="center">
+  <b>Your company's HR department, in a WhatsApp chat.</b><br>
+  Employees ask policy questions, check live leave balances, and get salary-slip PDFs —
+  securely, from their own phone. Powered by a free, fast <b>Groq</b> LLM.
+</p>
 
-- 📄 **Answer HR policy questions** from your documents (RAG over a FAISS vector store)
-- 🗓️ **Report live employee data** from an HRMS (e.g. *"How many paid leaves do I have left this month?"*)
-- 🧾 **Generate a salary slip PDF** on demand and send it back on WhatsApp
-- 🤖 **Route intelligently** — a fast Groq model decides whether each message is a policy question, an HRMS lookup, or a salary-slip request
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.10%2B-blue.svg" alt="Python">
+  <img src="https://img.shields.io/badge/LLM-Groq-orange.svg" alt="Groq">
+  <img src="https://img.shields.io/badge/RAG-FAISS%20%2B%20LangChain-green.svg" alt="RAG">
+  <img src="https://img.shields.io/badge/WhatsApp-Twilio-25D366.svg" alt="Twilio WhatsApp">
+  <img src="https://img.shields.io/badge/license-MIT-lightgrey.svg" alt="License: MIT">
+  <a href="https://github.com/Abhiinnovates/whatsapp-hr-assistant/stargazers">
+    <img src="https://img.shields.io/github/stars/Abhiinnovates/whatsapp-hr-assistant?style=social" alt="GitHub stars">
+  </a>
+</p>
+
+---
+
+> ⭐ **If this project helps you, please star it** — it genuinely helps others discover it.
+
+<!-- Record a 30s demo (see demo.md) and drop the GIF here — it's the #1 driver of stars:
+<p align="center"><img src="assets/demo.gif" alt="Demo" width="320"></p>
+-->
+
+## What it does
+
+- 📄 **Answers HR policy questions** from your documents (RAG over a FAISS vector store) — grounded, with sources, no hallucinated policies.
+- 🗓️ **Reports live employee data** from an HRMS (e.g. *"How many paid leaves do I have left this month?"*).
+- 🧾 **Generates a salary-slip PDF** on demand and sends it back on WhatsApp.
+- 🔐 **Verifies identity with an OTP** (emailed code) before sharing anything personal.
+- 🤖 **Routes intelligently** — a fast Groq model decides whether each message is a policy question, an HRMS lookup, or a salary-slip request.
 
 The LLM is **Groq** (free tier, very fast). The HRMS is a **mock** module today, behind a
 small interface so it can be swapped for a real backend (e.g. Zoho People) later.
+
+> 📖 **New here?** [`Project_Guide.md`](Project_Guide.md) is a deep, build-it-from-scratch
+> walkthrough (every file explained + a restart guide). 🎬 [`demo.md`](demo.md) is the
+> script for recording the demo GIF.
 
 ---
 
