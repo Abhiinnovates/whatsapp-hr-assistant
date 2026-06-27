@@ -1,0 +1,47 @@
+# ===== SECRETS — never commit =====
+.env
+*.env
+!*.env.example
+api/.env
+**/.env
+*.key
+*.pem
+credentials.json
+secrets.*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Virtual environments =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== Generated artifacts =====
+# Generated salary slips (runtime output). Sample HR docs in data/ ARE shipped
+# so the project works out of the box.
+generated_slips/
+chunks_output.txt
+
+# Vector store is large & regenerable from data/ via `python rag/ingest.py`.
+# Comment the next line out if you WANT to ship a prebuilt index.
+vectorstore/
+
+# ===== Editors / OS =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log

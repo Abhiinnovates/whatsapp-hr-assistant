@@ -1,0 +1,30 @@
+# Core dependencies
+langchain==0.3.0
+langchain-community==0.3.0
+langchain-core==0.3.0
+langchain-text-splitters==0.3.0
+
+# Vector store & embeddings
+faiss-cpu==1.8.0
+sentence-transformers==3.0.1
+
+# LLM providers
+langchain-groq>=0.2.0      # LangChain wrapper around Groq's API (free tier)
+groq>=0.11.0               # official Groq SDK
+# anthropic>=0.69.0        # (optional) Claude SDK — kept available via MODEL_TYPE=anthropic
+# langchain-anthropic>=0.3.0
+
+# HRMS + WhatsApp
+twilio>=9.0.0              # WhatsApp messaging (Twilio sandbox)
+fpdf2>=2.7.0               # salary-slip PDF generation
+
+# LLM & API
+fastapi==0.115.0
+uvicorn==0.30.0
+pydantic==2.9.0
+
+# Utilities
+python-multipart==0.0.12
+tiktoken==0.7.0
+tqdm==4.66.0
+python-dotenv==1.0.0
